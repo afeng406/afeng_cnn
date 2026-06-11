@@ -1,0 +1,8 @@
+- [x] 检查 dataset/train 和 dataset/test 文件夹是否存在
+- [x] 检查每个文件夹下是否有 glass, paper, plastic, metal 四个子文件夹
+- [x] 统计 glass 类别：train 集中约 80%，test 集约 20%
+- [x] 统计 paper 类别：train 集中约 80%，test 集约 20%
+- [x] 统计 plastic 类别：train 集中约 80%，test 集约 20%
+- [x] 统计 metal 类别：train 集中约 80%，test 集约 20%
+- [x] 验证 dataset/dataset-resized 中的所有原始文件是否完整
+- [x] 验证图片文件是否正确复制，没有损坏
